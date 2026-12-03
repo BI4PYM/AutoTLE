@@ -1,45 +1,45 @@
-AutoTLE run: 2026-12-03T12:34:11+08:00
-Summary: lists=1 satellites=41 added=0 updated=28 stale=1 same=5 skipped=0 errors=7
+AutoTLE run: 2026-12-03T16:34:11+08:00
+Summary: lists=1 satellites=41 added=0 updated=10 stale=0 same=24 skipped=0 errors=7
 
 time	list	satellite_id	name	source	status	detail
-2026-12-03T12:39:30+08:00	AutoTLE.json	25544	ISS	satnogs:3le-json	星历源比缓存更旧	
-2026-12-03T12:44:44+08:00	AutoTLE.json	27607	SAUDISAT 1C	satnogs:3le-json	星历源与缓存一致	
-2026-12-03T12:49:59+08:00	AutoTLE.json	43017	AO-91	satnogs:3le-json	成功更新	
-2026-12-03T12:55:14+08:00	AutoTLE.json	43678	DIWATA 2B	satnogs:3le-json	成功更新	
-2026-12-03T13:00:29+08:00	AutoTLE.json	44909	BREEZE-KM R/B	satnogs:3le-json	成功更新	
-2026-12-03T13:05:44+08:00	AutoTLE.json	7530	OSCAR 7	satnogs:3le-json	成功更新	
-2026-12-03T13:11:00+08:00	AutoTLE.json	40908	LILACSAT 2	satnogs:3le-json	成功更新	
-2026-12-03T13:16:15+08:00	AutoTLE.json	24278	JAS 2	satnogs:3le-json	成功更新	
-2026-12-03T13:21:32+08:00	AutoTLE.json	44879	OBJECT A	satnogs:3le-json	成功更新	
-2026-12-03T13:26:46+08:00	AutoTLE.json	48274	CSS (TIANHE-1)	satnogs:3le-json	星历源与缓存一致	
-2026-12-03T13:32:01+08:00	AutoTLE.json	43803	JY1SAT	satnogs:3le-json	星历源与缓存一致	
-2026-12-03T13:37:16+08:00	AutoTLE.json	57166	METEOR M2-3	satnogs:3le-json	成功更新	
-2026-12-03T13:42:31+08:00	AutoTLE.json	59051	METEOR M2-4	satnogs:3le-json	成功更新	
-2026-12-03T13:47:46+08:00	AutoTLE.json	50466	XW-3 (CAS 9)	satnogs:3le-json	成功更新	
-2026-12-03T13:53:02+08:00	AutoTLE.json	53106	MT-CUBE-2	satnogs:3le-json	星历源与缓存一致	
-2026-12-03T13:58:16+08:00	AutoTLE.json	43700	ES'HAIL 2	satnogs:3le-json	成功更新	
-2026-12-03T14:03:26+08:00	AutoTLE.json	43823	GEO-KOMPSAT-2A	satnogs:3le-json	成功更新	
-2026-12-03T14:08:40+08:00	AutoTLE.json	59112	SONATE-2	satnogs:3le-json	星历源与缓存一致	
-2026-12-03T14:13:55+08:00	AutoTLE.json	61781	OBJECT AY	satnogs:3le-json	成功更新	
-2026-12-03T14:19:13+08:00	AutoTLE.json	60209	MO-122(MESAT-1)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-03T14:24:27+08:00	AutoTLE.json	67291	OBJECT AV	satnogs:3le-json	成功更新	
-2026-12-03T14:29:44+08:00	AutoTLE.json	63237	OBJECT AD	satnogs:3le-json	成功更新	
-2026-12-03T14:35:00+08:00	AutoTLE.json	63239	OBJECT AF	satnogs:3le-json	成功更新	
-2026-12-03T14:40:16+08:00	AutoTLE.json	63238	OBJECT AE	satnogs:3le-json	成功更新	
-2026-12-03T14:45:31+08:00	AutoTLE.json	63215	OBJECT F	satnogs:3le-json	成功更新	
-2026-12-03T14:50:46+08:00	AutoTLE.json	63214	OBJECT E	satnogs:3le-json	成功更新	
-2026-12-03T14:56:04+08:00	AutoTLE.json	63213	OBJECT D	satnogs:3le-json	成功更新	
-2026-12-03T15:01:18+08:00	AutoTLE.json	63218	OBJECT J	satnogs:3le-json	成功更新	
-2026-12-03T15:06:33+08:00	AutoTLE.json	63219	OBJECT K	satnogs:3le-json	成功更新	
-2026-12-03T15:11:48+08:00	AutoTLE.json	63217	OBJECT H	satnogs:3le-json	成功更新	
-2026-12-03T15:17:03+08:00	AutoTLE.json	69000	GEMINI-POLLUX	satnogs:3le-json	成功更新	
-2026-12-03T15:22:17+08:00	AutoTLE.json	68446	HADES-SA (SPINNYONE)	satnogs:3le-json	成功更新	
-2026-12-03T15:27:33+08:00	AutoTLE.json	38771	METOP-B	satnogs:3le-json	成功更新	
-2026-12-03T15:32:47+08:00	AutoTLE.json	43689	METOP-C	satnogs:3le-json	成功更新	
-2026-12-03T15:38:01+08:00	AutoTLE.json	43491	FENGYUN 2H	satnogs:3le-json	成功更新	
-2026-12-03T15:43:19+08:00	AutoTLE.json	40367	FENGYUN-2G	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-03T15:48:31+08:00	AutoTLE.json	2026-195E	BY-04	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-03T15:53:43+08:00	AutoTLE.json	2026-195F	JAMX01	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-03T15:58:55+08:00	AutoTLE.json	2026-227CP	UNNE-1B(HADES-E2)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-03T16:04:07+08:00	AutoTLE.json	2026-227CQ	HADES-L	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-03T16:09:19+08:00	AutoTLE.json	2026-227CL	ERMINAZ-2U	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-03T16:39:26+08:00	AutoTLE.json	25544	ISS (ZARYA)	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T16:44:40+08:00	AutoTLE.json	27607	SAUDISAT 1C	satnogs:3le-json	成功更新	
+2026-12-03T16:49:54+08:00	AutoTLE.json	43017	AO-91	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T16:55:09+08:00	AutoTLE.json	43678	DIWATA 2B	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:00:23+08:00	AutoTLE.json	44909	BREEZE-KM R/B	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:05:38+08:00	AutoTLE.json	7530	OSCAR 7	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:10:52+08:00	AutoTLE.json	40908	LILACSAT 2	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:16:06+08:00	AutoTLE.json	24278	JAS 2	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:21:21+08:00	AutoTLE.json	44879	OBJECT A	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:26:35+08:00	AutoTLE.json	48274	CSS (TIANHE-1)	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:31:49+08:00	AutoTLE.json	43803	JY1SAT	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:37:03+08:00	AutoTLE.json	57166	METEOR M2-3	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:42:19+08:00	AutoTLE.json	59051	METEOR M2-4	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:47:33+08:00	AutoTLE.json	50466	XW-3 (CAS 9)	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:52:48+08:00	AutoTLE.json	53106	MT-CUBE-2	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T17:58:02+08:00	AutoTLE.json	43700	ES'HAIL 2	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:03:16+08:00	AutoTLE.json	43823	GEO-KOMPSAT-2A	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:08:21+08:00	AutoTLE.json	59112	SONATE-2	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:13:40+08:00	AutoTLE.json	61781	OBJECT AY	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:18:59+08:00	AutoTLE.json	60209	MO-122(MESAT-1)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-03T18:24:16+08:00	AutoTLE.json	67291	OBJECT AV	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:29:31+08:00	AutoTLE.json	63237	OBJECT AD	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:34:45+08:00	AutoTLE.json	63239	OBJECT AF	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:39:59+08:00	AutoTLE.json	63238	OBJECT AE	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:45:13+08:00	AutoTLE.json	63215	OBJECT F	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T18:50:28+08:00	AutoTLE.json	63214	OBJECT E	satnogs:3le-json	成功更新	
+2026-12-03T18:55:45+08:00	AutoTLE.json	63213	OBJECT D	satnogs:3le-json	成功更新	
+2026-12-03T19:01:01+08:00	AutoTLE.json	63218	OBJECT J	satnogs:3le-json	成功更新	
+2026-12-03T19:06:15+08:00	AutoTLE.json	63219	OBJECT K	satnogs:3le-json	成功更新	
+2026-12-03T19:11:31+08:00	AutoTLE.json	63217	OBJECT H	satnogs:3le-json	成功更新	
+2026-12-03T19:16:45+08:00	AutoTLE.json	69000	GEMINI-POLLUX	satnogs:3le-json	星历源与缓存一致	
+2026-12-03T19:22:01+08:00	AutoTLE.json	68446	HADES-SA (SPINNYONE)	satnogs:3le-json	成功更新	
+2026-12-03T19:27:15+08:00	AutoTLE.json	38771	METOP-B	satnogs:3le-json	成功更新	
+2026-12-03T19:32:30+08:00	AutoTLE.json	43689	METOP-C	satnogs:3le-json	成功更新	
+2026-12-03T19:37:45+08:00	AutoTLE.json	43491	FENGYUN 2H	satnogs:3le-json	成功更新	
+2026-12-03T19:43:01+08:00	AutoTLE.json	40367	FENGYUN-2G	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-03T19:48:12+08:00	AutoTLE.json	2026-195E	BY-04	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-03T19:53:24+08:00	AutoTLE.json	2026-195F	JAMX01	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-03T19:58:36+08:00	AutoTLE.json	2026-227CP	UNNE-1B(HADES-E2)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-03T20:03:49+08:00	AutoTLE.json	2026-227CQ	HADES-L	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-03T20:09:01+08:00	AutoTLE.json	2026-227CL	ERMINAZ-2U	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
