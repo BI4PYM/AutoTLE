@@ -1,45 +1,45 @@
-AutoTLE run: 2026-12-14T14:34:10+08:00
-Summary: lists=1 satellites=41 added=0 updated=33 stale=0 same=1 skipped=0 errors=7
+AutoTLE run: 2026-12-14T18:34:11+08:00
+Summary: lists=1 satellites=41 added=0 updated=24 stale=0 same=10 skipped=0 errors=7
 
 time	list	satellite_id	name	source	status	detail
-2026-12-14T14:37:30+08:00	AutoTLE.json	25544	ISS (ZARYA)	satnogs:3le-json	成功更新	
-2026-12-14T14:40:24+08:00	AutoTLE.json	27607	SAUDISAT 1C	satnogs:3le-json	成功更新	
-2026-12-14T14:43:20+08:00	AutoTLE.json	43017	AO-91	satnogs:3le-json	成功更新	
-2026-12-14T14:46:07+08:00	AutoTLE.json	43678	DIWATA 2B	satnogs:3le-json	成功更新	
-2026-12-14T14:49:22+08:00	AutoTLE.json	44909	BREEZE-KM R/B	satnogs:3le-json	成功更新	
-2026-12-14T14:52:15+08:00	AutoTLE.json	7530	OSCAR 7	satnogs:3le-json	成功更新	
-2026-12-14T14:55:37+08:00	AutoTLE.json	40908	LILACSAT 2	satnogs:3le-json	成功更新	
-2026-12-14T14:59:03+08:00	AutoTLE.json	24278	JAS 2	satnogs:3le-json	成功更新	
-2026-12-14T15:03:02+08:00	AutoTLE.json	44879	OBJECT A	satnogs:3le-json	成功更新	
-2026-12-14T15:06:03+08:00	AutoTLE.json	48274	CSS (TIANHE-1)	satnogs:3le-json	成功更新	
-2026-12-14T15:09:18+08:00	AutoTLE.json	43803	JY1SAT	satnogs:3le-json	成功更新	
-2026-12-14T15:12:46+08:00	AutoTLE.json	57166	METEOR M2-3	satnogs:3le-json	成功更新	
-2026-12-14T15:16:08+08:00	AutoTLE.json	59051	METEOR M2-4	satnogs:3le-json	成功更新	
-2026-12-14T15:19:45+08:00	AutoTLE.json	50466	XW-3 (CAS 9)	satnogs:3le-json	成功更新	
-2026-12-14T15:23:00+08:00	AutoTLE.json	53106	MT-CUBE-2	satnogs:3le-json	星历源与缓存一致	
-2026-12-14T15:26:20+08:00	AutoTLE.json	43700	ES'HAIL 2	satnogs:3le-json	成功更新	
-2026-12-14T15:29:45+08:00	AutoTLE.json	43823	GEO-KOMPSAT-2A	satnogs:3le-json	成功更新	
-2026-12-14T15:33:07+08:00	AutoTLE.json	59112	SONATE-2	satnogs:3le-json	成功更新	
-2026-12-14T15:36:30+08:00	AutoTLE.json	61781	OBJECT AY	satnogs:3le-json	成功更新	
-2026-12-14T15:40:01+08:00	AutoTLE.json	60209	MO-122(MESAT-1)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-14T15:43:14+08:00	AutoTLE.json	67291	OBJECT AV	satnogs:3le-json	成功更新	
-2026-12-14T15:46:15+08:00	AutoTLE.json	63237	OBJECT AD	satnogs:3le-json	成功更新	
-2026-12-14T15:49:15+08:00	AutoTLE.json	63239	OBJECT AF	satnogs:3le-json	成功更新	
-2026-12-14T15:52:24+08:00	AutoTLE.json	63238	OBJECT AE	satnogs:3le-json	成功更新	
-2026-12-14T15:55:31+08:00	AutoTLE.json	63215	OBJECT F	satnogs:3le-json	成功更新	
-2026-12-14T15:58:02+08:00	AutoTLE.json	63214	OBJECT E	satnogs:3le-json	成功更新	
-2026-12-14T16:00:54+08:00	AutoTLE.json	63213	OBJECT D	satnogs:3le-json	成功更新	
-2026-12-14T16:04:09+08:00	AutoTLE.json	63218	OBJECT J	satnogs:3le-json	成功更新	
-2026-12-14T16:06:47+08:00	AutoTLE.json	63219	OBJECT K	satnogs:3le-json	成功更新	
-2026-12-14T16:09:39+08:00	AutoTLE.json	63217	OBJECT H	satnogs:3le-json	成功更新	
-2026-12-14T16:12:59+08:00	AutoTLE.json	69000	GEMINI-POLLUX	satnogs:3le-json	成功更新	
-2026-12-14T16:15:35+08:00	AutoTLE.json	68446	HADES-SA (SPINNYONE)	satnogs:3le-json	成功更新	
-2026-12-14T16:18:02+08:00	AutoTLE.json	38771	METOP-B	satnogs:3le-json	成功更新	
-2026-12-14T16:20:50+08:00	AutoTLE.json	43689	METOP-C	satnogs:3le-json	成功更新	
-2026-12-14T16:23:28+08:00	AutoTLE.json	43491	FENGYUN 2H	satnogs:3le-json	成功更新	
-2026-12-14T16:26:51+08:00	AutoTLE.json	40367	FENGYUN-2G	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-14T16:29:45+08:00	AutoTLE.json	2026-195E	BY-04	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-14T16:32:06+08:00	AutoTLE.json	2026-195F	JAMX01	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-14T16:34:42+08:00	AutoTLE.json	2026-227CP	UNNE-1B(HADES-E2)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-14T16:37:57+08:00	AutoTLE.json	2026-227CQ	HADES-L	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
-2026-12-14T16:41:01+08:00	AutoTLE.json	2026-227CL	ERMINAZ-2U	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; KVN: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-14T18:39:14+08:00	AutoTLE.json	25544	ISS (ZARYA)	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T18:42:39+08:00	AutoTLE.json	27607	SAUDISAT 1C	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T18:45:31+08:00	AutoTLE.json	43017	AO-91	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T18:48:20+08:00	AutoTLE.json	43678	DIWATA 2B	satnogs:3le-json	成功更新	
+2026-12-14T18:51:10+08:00	AutoTLE.json	44909	BREEZE-KM R/B	satnogs:3le-json	成功更新	
+2026-12-14T18:54:00+08:00	AutoTLE.json	7530	OSCAR 7	satnogs:3le-json	成功更新	
+2026-12-14T18:56:50+08:00	AutoTLE.json	40908	LILACSAT 2	satnogs:3le-json	成功更新	
+2026-12-14T18:59:41+08:00	AutoTLE.json	24278	JAS 2	satnogs:3le-json	成功更新	
+2026-12-14T19:02:30+08:00	AutoTLE.json	44879	OBJECT A	satnogs:3le-json	成功更新	
+2026-12-14T19:05:21+08:00	AutoTLE.json	48274	CSS (TIANHE-1)	satnogs:3le-json	成功更新	
+2026-12-14T19:08:10+08:00	AutoTLE.json	43803	JY1SAT	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T19:11:00+08:00	AutoTLE.json	57166	METEOR M2-3	satnogs:3le-json	成功更新	
+2026-12-14T19:13:51+08:00	AutoTLE.json	59051	METEOR M2-4	satnogs:3le-json	成功更新	
+2026-12-14T19:16:41+08:00	AutoTLE.json	50466	XW-3 (CAS 9)	satnogs:3le-json	成功更新	
+2026-12-14T19:19:33+08:00	AutoTLE.json	53106	MT-CUBE-2	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T19:22:23+08:00	AutoTLE.json	43700	ES'HAIL 2	satnogs:3le-json	成功更新	
+2026-12-14T19:25:13+08:00	AutoTLE.json	43823	GEO-KOMPSAT-2A	satnogs:3le-json	成功更新	
+2026-12-14T19:28:05+08:00	AutoTLE.json	59112	SONATE-2	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T19:30:57+08:00	AutoTLE.json	61781	OBJECT AY	satnogs:3le-json	成功更新	
+2026-12-14T19:33:48+08:00	AutoTLE.json	60209	MO-122(MESAT-1)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-14T19:36:38+08:00	AutoTLE.json	67291	OBJECT AV	satnogs:3le-json	成功更新	
+2026-12-14T19:39:31+08:00	AutoTLE.json	63237	OBJECT AD	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T19:42:23+08:00	AutoTLE.json	63239	OBJECT AF	satnogs:3le-json	成功更新	
+2026-12-14T19:45:12+08:00	AutoTLE.json	63238	OBJECT AE	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T19:48:01+08:00	AutoTLE.json	63215	OBJECT F	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T19:50:52+08:00	AutoTLE.json	63214	OBJECT E	satnogs:3le-json	成功更新	
+2026-12-14T19:53:42+08:00	AutoTLE.json	63213	OBJECT D	satnogs:3le-json	成功更新	
+2026-12-14T19:56:35+08:00	AutoTLE.json	63218	OBJECT J	satnogs:3le-json	成功更新	
+2026-12-14T19:59:26+08:00	AutoTLE.json	63219	OBJECT K	satnogs:3le-json	星历源与缓存一致	
+2026-12-14T20:02:17+08:00	AutoTLE.json	63217	OBJECT H	satnogs:3le-json	成功更新	
+2026-12-14T20:05:20+08:00	AutoTLE.json	69000	GEMINI-POLLUX	satnogs:3le-json	成功更新	
+2026-12-14T20:08:22+08:00	AutoTLE.json	68446	HADES-SA (SPINNYONE)	satnogs:3le-json	成功更新	
+2026-12-14T20:11:12+08:00	AutoTLE.json	38771	METOP-B	satnogs:3le-json	成功更新	
+2026-12-14T20:14:02+08:00	AutoTLE.json	43689	METOP-C	satnogs:3le-json	成功更新	
+2026-12-14T20:16:53+08:00	AutoTLE.json	43491	FENGYUN 2H	satnogs:3le-json	成功更新	
+2026-12-14T20:19:45+08:00	AutoTLE.json	40367	FENGYUN-2G	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: json: no TLE records; 3le: 200; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-14T20:22:28+08:00	AutoTLE.json	2026-195E	BY-04	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-14T20:25:17+08:00	AutoTLE.json	2026-195F	JAMX01	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-14T20:27:58+08:00	AutoTLE.json	2026-227CP	UNNE-1B(HADES-E2)	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-14T20:30:50+08:00	AutoTLE.json	2026-227CQ	HADES-L	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
+2026-12-14T20:33:38+08:00	AutoTLE.json	2026-227CL	ERMINAZ-2U	celestrak,satnogs,localtle,localjson	失败（使用缓存）	celestrak: JSON: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; KVN: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; CSV: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; XML: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; TLE: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>; satnogs: SatNOGS needs norad_cat_id or sat_id; localtle: no matching local ephemeris; localjson: no matching local ephemeris
