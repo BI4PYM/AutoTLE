@@ -8,7 +8,7 @@
 默认服务器（与 FileZilla 截图一致）:
     ftp.qsl.net:21
     显式 FTP over TLS（服务器不支持时自动回退为明文 FTP）
-    远程目录 /AutoTLE/
+    远程目录 /autotle/（所有远程路径统一转为小写）
 
 账号和密码来自一条 Windows 环境变量 AUTOTLE_FTP，格式为“用户名:密码”:
     setx AUTOTLE_FTP "你的用户名:你的密码"
@@ -20,12 +20,12 @@
     python upload_ftp.py --dry-run
     python upload_ftp.py logs.txt satellitelists
     python upload_ftp.py ..\\other.txt ..\\folder
-    python upload_ftp.py AutoTLE.txt satellites --remote-dir /AutoTLE/
+    python upload_ftp.py AutoTLE.txt satellites --remote-dir /autotle/
 
 未显式指定路径时，脚本读取自身所在目录下的 AutoTLE.txt 和 satellites/；
 显式传入的相对路径也按脚本所在目录解析，绝对路径不受影响。
-每个文件/文件夹会保留自身名称放到远程目录下，例如
-satellites/AutoTLE.csv 会变为 /AutoTLE/satellites/AutoTLE.csv。
+每个文件/文件夹会在远程目录下保持原有层级，但远程路径统一转为小写，例如
+satellites/AutoTLE.csv 会变为 /autotle/satellites/autotle.csv。
 """
 
 from __future__ import annotations
@@ -45,7 +45,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_SOURCES = ("./AutoTLE.txt", "./satellites/")
 DEFAULT_HOST = "ftp.qsl.net"
 DEFAULT_PORT = 21
-DEFAULT_REMOTE_DIR = "/AutoTLE/"
+DEFAULT_REMOTE_DIR = "/autotle/"
 CREDENTIALS_ENV = "AUTOTLE_FTP"
 BLOCK_SIZE = 64 * 1024
 
@@ -58,6 +58,25 @@ class LoginError(Exception):
     """服务器拒绝了 FTP 登录。"""
 
 
+class SessionReusingFTP_TLS(ftplib.FTP_TLS):
+    """数据通道复用控制连接的 TLS 会话。
+
+    vsftpd 的 require_ssl_reuse=YES（默认开启）要求数据连接复用控制连接的
+    TLS 会话；Python 标准 FTP_TLS 默认不复用，会报：
+        522 SSL connection failed; session reuse required
+    """
+
+    def ntransfercmd(self, cmd, rest=None):
+        conn, size = ftplib.FTP.ntransfercmd(self, cmd, rest)
+        if self._prot_p:
+            conn = self.context.wrap_socket(
+                conn,
+                server_hostname=self.host,
+                session=self.sock.session,
+            )
+        return conn, size
+
+
 @dataclass(frozen=True)
 class Transfer:
     local: Path
@@ -66,7 +85,7 @@ class Transfer:
 
 
 def normalize_remote_dir(value: str) -> str:
-    """返回不带末尾斜杠的远程 POSIX 绝对路径。"""
+    """返回不带末尾斜杠、全小写的远程 POSIX 绝对路径。"""
     path = value.strip().replace("\\", "/")
     if not path:
         raise ConfigError("远程目录不能为空。")
@@ -75,12 +94,12 @@ def normalize_remote_dir(value: str) -> str:
         path = "/" + path
     if path.startswith("//"):
         path = "/" + path.lstrip("/")
-    return path.rstrip("/") or "/"
+    return (path.rstrip("/") or "/").lower()
 
 
 def remote_join(base: str, *parts: str) -> str:
-    """拼接远程路径，保持 POSIX 斜杠。"""
-    return posixpath.join(base, *parts)
+    """拼接远程路径，保持 POSIX 斜杠并统一转为小写。"""
+    return posixpath.join(base.lower(), *(part.lower() for part in parts))
 
 
 def collect_transfers(
@@ -217,7 +236,7 @@ def connect_and_login(
     if tls_mode == "off":
         return _plain_session(host, port, timeout, username, password), False
 
-    ftps = ftplib.FTP_TLS(
+    ftps = SessionReusingFTP_TLS(
         context=build_tls_context(insecure_tls), timeout=timeout
     )
     try:
