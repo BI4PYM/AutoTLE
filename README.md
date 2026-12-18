@@ -38,9 +38,15 @@ GEMINI-POLLUX,HADES-SA,BY70-4,JAMX01,METOP-B/C
 
 食用方法：把追星软件（如Orbitrn，“追星”等）的TLE来源设置为
 
+http://autotle.bi4pym.cn/AutoTLE.txt
+
 http://raw.githubusercontent.com/BI4PYM/AutoTLE/refs/heads/master/AutoTLE.txt
 
-http://autotle.bi4pym.cn/AutoTLE.txt
+https://www.qsl.net/bi4pym/autotle/autotle.txt
+
+bi4pym.cn源为Cloudflare代理，境内应该能访问
+
+qsl.net源强制https，不兼容Orbitrn
 
 如无法更新，可自行寻找github镜像源使用
 
